@@ -1,3 +1,5 @@
+-- hi git
+
 show databases;
 drop database company;
 create database roshan;
